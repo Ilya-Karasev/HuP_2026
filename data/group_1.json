@@ -15,15 +15,23 @@
     "Начертание",
     "Поля",
     "Абзацный отступ",
+    "Качество воспроизведения",
     "Выравнивание",
     "Автоматическая расстановка переносов",
-    "Висячие строки",
-    "Качество воспроизведения"
+    "Висячие строки"
   ],
   "statistics": {
     "total_requirements": 43,
-    "GOST-7.32-2017": 28,
-    "STO-13-2016": 15,
+    "by_source": [
+      {
+        "document": "ГОСТ 7.32-2017",
+        "count": 28
+      },
+      {
+        "document": "СТО-13-2016",
+        "count": 15
+      }
+    ],
     "total_categories": 13
   },
   "requirements": [
@@ -498,7 +506,7 @@
       "requirement_type": "formatting",
       "object": "напечатанный текст",
       "property": "четкость воспроизведения",
-      "operator": "satisfies",
+      "operator": "conforms_to",
       "value": "четкое воспроизведение",
       "unit": null,
       "modality": "mandatory",
@@ -519,7 +527,7 @@
       "requirement_type": "formatting",
       "object": "иллюстрации",
       "property": "четкость воспроизведения",
-      "operator": "satisfies",
+      "operator": "conforms_to",
       "value": "четкое воспроизведение",
       "unit": null,
       "modality": "mandatory",
@@ -540,7 +548,7 @@
       "requirement_type": "formatting",
       "object": "таблицы",
       "property": "четкость воспроизведения",
-      "operator": "satisfies",
+      "operator": "conforms_to",
       "value": "четкое воспроизведение",
       "unit": null,
       "modality": "mandatory",
@@ -561,7 +569,7 @@
       "requirement_type": "formatting",
       "object": "распечатки программ",
       "property": "четкость воспроизведения",
-      "operator": "satisfies",
+      "operator": "conforms_to",
       "value": "четкое воспроизведение",
       "unit": null,
       "modality": "mandatory",
@@ -624,7 +632,7 @@
       "requirement_type": "formatting",
       "object": "линии, буквы, цифры и знаки",
       "property": "контрастность",
-      "operator": "equal",
+      "operator": "equals",
       "value": "одинаковая",
       "unit": null,
       "modality": "mandatory",
